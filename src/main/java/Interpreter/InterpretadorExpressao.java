@@ -1,4 +1,6 @@
 package Interpreter;
 
-public class InterpretadorExpressao {
+public interface InterpretadorExpressao {
+
+    double interpretar();
 }
